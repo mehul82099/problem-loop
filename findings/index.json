@@ -8,5 +8,10 @@
     "file": "2026-12-14T1615Z-copytree-existing-symlink.md",
     "source": "https://github.com/python/cpython/issues/105919",
     "at": "2026-12-15T09:12:08+05:30"
+  },
+  {
+    "file": "2026-12-15T1615Z-argparse-subparser-namespace.md",
+    "source": "https://github.com/python/cpython/issues/89398",
+    "at": "2026-12-15T22:27:07+05:30"
   }
 ]
