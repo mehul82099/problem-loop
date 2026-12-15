@@ -3,5 +3,10 @@
     "file": "2026-12-13T1615Z-asdict-cycle-recursion.md",
     "source": "https://github.com/python/cpython/issues/94345",
     "at": "2026-12-14T01:32:23+05:30"
+  },
+  {
+    "file": "2026-12-14T1615Z-copytree-existing-symlink.md",
+    "source": "https://github.com/python/cpython/issues/105919",
+    "at": "2026-12-15T09:12:08+05:30"
   }
 ]
